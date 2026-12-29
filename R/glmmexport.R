@@ -805,3 +805,17 @@ export_model_summary <- function(
 
   invisible(output)
 }
+
+
+## running package github info
+
+install.packages(c("usethis", "gitcreds"))
+usethis::use_mit_license("Your Name")   # lets other people use it
+packageVersion("glmmexport")            # note this for the paper
+
+usethis::use_git_config(user.name = "salmon-exe", user.email = "s.woodnutt@gmail.com")
+usethis::create_github_token()   # opens GitHub: click Generate, copy the token
+gitcreds::gitcreds_set()         # paste the token here
+
+usethis::use_git()                     # say yes to commit; restart RStudio if asked
+usethis::use_github(private = TRUE)    # creates the repository and uploads

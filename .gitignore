@@ -7,3 +7,5 @@
 # Don't upload generated model outputs
 *.xlsx
 *.xls
+.httr-oauth
+.quarto
