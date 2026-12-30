@@ -1,7 +1,7 @@
 Package: glmmexport
 Type: Package
 Title: Export Model Summaries from glmmTMB to Excel
-Version: 0.2.0
+Version: 0.2.1
 Authors@R: person("Samuel", "Woodnutt", email = "s.woodnutt@soton.ac.uk", role = c("aut", "cre"))
 Description: Exports detailed model summaries from glmmTMB models into Excel workbooks,
     supporting sequential appending of multiple models with diagnostics and statistics.
@@ -14,5 +14,5 @@ Imports:
     glmmTMB,
     glue,
     openxlsx,
-    performance
+    car
 RoxygenNote: 7.3.2
